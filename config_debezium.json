@@ -1,0 +1,23 @@
+{
+  "name": "postgres-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+
+    "topic.prefix": "dbserver1",
+
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "postgres",
+    "database.password": "postgres",
+    "database.dbname": "orders_db",
+
+    "plugin.name": "pgoutput",
+
+    "slot.name": "orders_slot",
+    "publication.name": "dbz_publication",
+
+    "table.include.list": "public.orders",
+
+    "snapshot.mode": "initial"
+  }
+}
